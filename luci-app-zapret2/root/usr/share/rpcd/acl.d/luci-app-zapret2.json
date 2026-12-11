@@ -23,8 +23,9 @@
 			},
 			"uci": [ "zapret2", "network" ],
 			"ubus": {
-				"luci": [ "getInitList", "setInitAction" ],
-				"service": [ "list" ]
+				"luci": [ "getInitList" ],
+				"service": [ "list" ],
+				"rc": [ "init" ]
 			}
 		},
 		"write": {
