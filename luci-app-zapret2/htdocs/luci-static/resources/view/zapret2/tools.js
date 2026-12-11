@@ -78,8 +78,8 @@ return baseclass.extend({
     }),
 
     callInitAction: rpc.declare({
-        object: 'luci',
-        method: 'setInitAction',
+        object: 'rc',
+        method: 'init',
         params: [ 'name', 'action' ],
         expect: { result: false }
     }),
